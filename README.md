@@ -1,4 +1,4 @@
-# 🤖 AI Customer Triage & Workflow Assistant
+# 🤖 AI Customer Triage & Workflow Assistant - https://aiworkflow-assistant.streamlit.app/
 
 An end-to-end AI operations prototype that ingests unstructured customer messages, extracts structured metadata using Gemini (`gemini-3.5-flash-lite`), persists tickets in SQLite, triggers conditional escalation workflows for high-urgency issues, and provides an interactive **Streamlit** dashboard for live testing.
 
